@@ -39,12 +39,13 @@
   "01a21990-d1c6-7354-bf88-7bee4614656f",
   "01a22d9e-c7cb-7bc6-88d0-c2532495e98e",
   "01a239ac-d265-7df0-b662-80ddbf84da4e",
-  "01a23f3d-c179-714f-b133-e0927c964c0d"
+  "01a23f3d-c179-714f-b133-e0927c964c0d",
+  "01a2427a-14b8-79a0-a673-7dbadc6cdc64"
  ],
  "blogs": [
   "https://www.anthropic.com/engineering/redesigning-source-control",
   "https://www.anthropic.com/engineering/how-we-contain-claude",
   "https://www.anthropic.com/engineering/april-23-postmortem"
  ],
- "last_digest": "2026-12-03"
+ "last_digest": "2026-12-04"
 }
